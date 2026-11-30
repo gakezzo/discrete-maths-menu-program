@@ -1,0 +1,6 @@
+﻿  k00332958.cpp
+C:\Users\igorg\Desktop\C++\k00332958\k00332958\k00332958.cpp(123,23): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\igorg\Desktop\C++\k00332958\k00332958\k00332958.cpp(125,22): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\igorg\Desktop\C++\k00332958\k00332958\k00332958.cpp(158,37): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\igorg\Desktop\C++\k00332958\k00332958\k00332958.cpp(158,19): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  k00332958.vcxproj -> C:\Users\igorg\Desktop\C++\k00332958\x64\Debug\k00332958.exe

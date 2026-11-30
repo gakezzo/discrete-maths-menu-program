@@ -1,0 +1,11 @@
+﻿  k00332958.cpp
+C:\Users\igorg\Desktop\k00332958\k00332958\k00332958.cpp(123,23): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\igorg\Desktop\k00332958\k00332958\k00332958.cpp(125,22): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\igorg\Desktop\k00332958\k00332958\k00332958.cpp(158,37): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Users\igorg\Desktop\k00332958\k00332958\k00332958.cpp(158,19): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  Generating code
+  92 of 95 functions (96.8%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  k00332958.vcxproj -> C:\Users\igorg\Desktop\k00332958\x64\Release\k00332958.exe
