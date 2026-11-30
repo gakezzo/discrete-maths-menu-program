@@ -100,3 +100,15 @@ The inverse of matrix A is:
 2.000 1.000 4.000
 3.000 5.000 1.000
 2.000 0.000 6.000
+
+How to run:
+
+Install Visual Studio with the .NET desktop development workload.
+Clone this repository or download it as a ZIP.
+Open the .sln file in Visual Studio.
+Press F5 (or click Start) to run.
+Choose option 1 first. The sample data is only loaded when you select it, so the other options need it.
+
+Performance Tip:
+
+For large inputs such as n = 987654323 in the prime factorization program, switch the build configuration from Debug to Release in Visual Studio (via the Configuration Manager). Release mode enables compiler optimizations and runs noticeably faster on large values.
